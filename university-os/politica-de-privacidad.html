@@ -44,7 +44,7 @@
 <h2>4. Permisos del teléfono</h2>
 <table>
 <tr><th>Permiso</th><th>Para qué</th></tr>
-<tr><td>Cámara</td><td>Escanear documentos y apuntes (se pide al abrir el escáner). El texto se reconoce en el teléfono con Google ML Kit.</td></tr>
+<tr><td>Cámara</td><td>Escanear documentos y apuntes (se pide al abrir el escáner). El texto se reconoce en el teléfono con Google ML Kit, que envía a Google datos técnicos de diagnóstico (modelo del teléfono, versión de la app, rendimiento y errores, con un identificador por instalación que no te identifica).</td></tr>
 <tr><td>Micrófono</td><td>Notas de voz del asistente con IA en la nube (se pide al tocar el micrófono).</td></tr>
 <tr><td>Notificaciones</td><td>Avisos de clases, entregas, evaluaciones, turnos de trabajo y Agenda.</td></tr>
 <tr><td>Alarmas exactas</td><td>Que los avisos lleguen a su hora. Sin él llegan con unos minutos de diferencia.</td></tr>
@@ -54,7 +54,7 @@
 <p>Los avisos pueden leerse en voz alta con la voz del teléfono. Por defecto no se dicen nombres de cursos ni de tareas, y no se leen con el teléfono en silencio, en vibración o durante una llamada.</p>
 
 <h2>5. Con quién se comparten los datos</h2>
-<p>No vendemos tus datos, no mostramos publicidad y no usamos herramientas de analítica. Solo intervienen estos proveedores, que tratan los datos por encargo nuestro para que la app funcione: <strong>Google</strong> (Firebase Authentication y Cloud Firestore), <strong>Supabase</strong> (archivos y contadores) y <strong>Groq</strong> (solo si activas la IA en la nube). Si activas la IA en el teléfono, el modelo Gemma se descarga de GitHub; esa descarga no incluye datos tuyos. Tus archivos solo los ve otra persona si tú le das un código para compartirlos, y puedes retirarle el acceso cuando quieras.</p>
+<p>No vendemos tus datos, no mostramos publicidad y no usamos herramientas de analítica propias. Solo intervienen estos proveedores, que tratan los datos por encargo nuestro para que la app funcione: <strong>Google</strong> (Firebase Authentication y Cloud Firestore), <strong>Supabase</strong> (archivos y contadores) y <strong>Groq</strong> (solo si activas la IA en la nube). Si activas la IA en el teléfono, el modelo Gemma se descarga de GitHub; esa descarga no incluye datos tuyos. Tus archivos solo los ve otra persona si tú le das un código para compartirlos, y puedes retirarle el acceso cuando quieras.</p>
 
 <h2>6. Seguridad</h2>
 <p>Todas las conexiones usan HTTPS. Cada estudiante solo puede leer sus propios datos: lo garantizan las reglas de seguridad de Firestore y nuestro servidor de archivos, que comprueba tu sesión en cada operación.</p>
@@ -82,9 +82,9 @@
 <h2>AI assistant</h2>
 <p>Local mode and on-phone AI (Gemma) run entirely on your phone. Cloud AI is optional and off by default: when you turn it on, your question and the context needed for the answer (related excerpts of your notes and documents, practice questions and, if you allow it, your schedule) are sent to Groq, Inc. through our server. Voice notes recorded in the assistant are sent to Groq for transcription and then deleted from the phone.</p>
 <h2>Permissions</h2>
-<p>Camera (document scanner; text is recognized on the phone with Google ML Kit), microphone (assistant voice notes with cloud AI), notifications and exact alarms (class, deadline, assessment, work and agenda reminders, optionally read aloud; never in silent or vibrate mode or during calls), boot completed (reschedule reminders) and internet.</p>
+<p>Camera (document scanner; text is recognized on the phone with Google ML Kit, which sends Google technical diagnostics such as phone model, app version, performance and errors, with a per-install ID that does not identify you), microphone (assistant voice notes with cloud AI), notifications and exact alarms (class, deadline, assessment, work and agenda reminders, optionally read aloud; never in silent or vibrate mode or during calls), boot completed (reschedule reminders) and internet.</p>
 <h2>Sharing</h2>
-<p>We do not sell your data, show ads or use analytics. Only Google (Firebase), Supabase and Groq (only with cloud AI) process data on our behalf. Your files are visible to someone else only if you give them a share code, which you can revoke.</p>
+<p>We do not sell your data, show ads or use our own analytics tools. Only Google (Firebase), Supabase and Groq (only with cloud AI) process data on our behalf. Your files are visible to someone else only if you give them a share code, which you can revoke.</p>
 <h2>Security</h2>
 <p>All connections use HTTPS. Each student can only read their own data: Firestore security rules and our file server check your session on every request.</p>
 <h2>Retention and deletion</h2>
