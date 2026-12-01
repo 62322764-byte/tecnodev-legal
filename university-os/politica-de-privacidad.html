@@ -5,38 +5,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>University OS — Política de privacidad</title>
 <style>
-  body { font-family: system-ui, sans-serif; line-height: 1.55; max-width: 44rem; margin: 0 auto; padding: 1rem 1rem 3rem; color: #1b1530; background: #fff; }
-  h1 { font-size: 1.5rem; } h2 { font-size: 1.15rem; margin-top: 2rem; }
+  body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 46rem; margin: 0 auto; padding: 1rem 1rem 3rem; color: #1b1530; background: #fff; }
+  h1 { font-size: 1.55rem; margin-top: 2.2rem; } h2 { font-size: 1.15rem; margin-top: 1.8rem; }
   table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { border: 1px solid #d9d3ea; padding: .45rem .55rem; text-align: left; vertical-align: top; }
   th { background: #f3f0fb; }
   .nota { border-left: 4px solid #6d4bd8; background: #f5f2fd; padding: .6rem .9rem; }
-  nav { font-size: .9rem; margin-bottom: 1rem; }
-  @media (prefers-color-scheme: dark) { body { background: #100d18; color: #e8e4f3; } th { background: #1e1830; } th, td { border-color: #352d4d; } .nota { background: #1b1530; border-color: #a58cff; } a { color: #b9a6ff; } }
+  nav { font-size: .92rem; margin-bottom: .5rem; } .langs { font-size: .92rem; }
+  hr { border: none; border-top: 1px solid #d9d3ea; margin: 2.5rem 0 0; }
+  @media (prefers-color-scheme: dark) { body { background: #100d18; color: #e8e4f3; } th { background: #1e1830; } th, td { border-color: #352d4d; } .nota { background: #1b1530; border-color: #a58cff; } a { color: #b9a6ff; } hr { border-color: #352d4d; } }
 </style>
 </head>
 <body>
-<nav><a href="index.html">University OS</a> · <a href="politica-de-privacidad.html">Privacidad / Privacy</a> · <a href="eliminar-cuenta.html">Eliminar cuenta / Delete account</a></nav>
-<h1>Política de privacidad de University OS</h1>
-<p>Última actualización: 1 de diciembre de 2026. <a href="#english">English below</a>.</p>
-<p>University OS es una app para organizar la vida universitaria: cursos, horario, entregas, evaluaciones, apuntes, estudio y un asistente. Responsable: TecnoDev. Contacto: <strong>cerronsotokleideranthony@gmail.com</strong>.</p>
+<nav><a href="index.html">University OS</a> · <a href="politica-de-privacidad.html">Privacidad / Privacy / Privacidade</a> · <a href="terminos.html">Términos / Terms / Termos</a> · <a href="eliminar-cuenta.html">Eliminar cuenta / Delete account / Excluir conta</a></nav><p class="langs"><a href="#es">Español</a> · <a href="#en">English</a> · <a href="#pt">Português (Brasil)</a></p>
+<h1 id="es">Política de privacidad de University OS</h1>
+<p>Vigente desde el 1 de diciembre de 2026. Responsable: TecnoDev (Perú). Contacto: <strong>cerronsotokleideranthony@gmail.com</strong>.</p>
+<p>University OS es una app para organizar la vida universitaria: cursos, horario, entregas, evaluaciones, apuntes, estudio, documentos y un asistente. Esta política explica qué datos usa, para qué, dónde se guardan, con quién se comparten y cómo ejercer tus derechos. Se aplica la Ley N.º 29733, Ley de Protección de Datos Personales del Perú, y su reglamento.</p>
 
 <h2>1. Sin cuenta, todo queda en tu teléfono</h2>
-<p>Puedes usar la app sin crear una cuenta. En ese modo tus datos se guardan solo en el almacenamiento privado de la app y no se envían a ningún servidor. Las copias de seguridad automáticas de Android están desactivadas para esta app.</p>
+<p>Puedes usar la app sin cuenta. En ese modo tus datos se guardan solo en el almacenamiento privado de la app y no se envían a ningún servidor. Las copias de seguridad automáticas de Android están desactivadas para esta app.</p>
 
 <h2>2. Datos que se usan con una cuenta</h2>
 <table>
 <tr><th>Dato</th><th>Para qué</th><th>Dónde se guarda</th></tr>
-<tr><td>Nombre, correo y, si entras con Google, la foto de la cuenta</td><td>Iniciar sesión y mostrar tu perfil</td><td>Firebase Authentication (Google)</td></tr>
+<tr><td>Nombre, correo y, si entras con Google, la foto de la cuenta</td><td>Iniciar sesión (con correo y contraseña o con Google) y mostrar tu perfil</td><td>Firebase Authentication (Google LLC)</td></tr>
 <tr><td>Identificador de usuario</td><td>Separar tus datos de los de otras personas</td><td>Firebase y Supabase</td></tr>
-<tr><td>Perfil académico (universidad, facultad, carrera, ciclo y, si lo escribes, código de estudiante)</td><td>Configurar la app</td><td>Cloud Firestore (Google)</td></tr>
-<tr><td>Datos académicos y de estudio (cursos, horario, entregas, notas, apuntes, tarjetas, preguntas, Agenda y conversaciones con el asistente)</td><td>Sincronizarlos entre tus dispositivos y no perderlos</td><td>Cloud Firestore (Google)</td></tr>
-<tr><td>Archivos que decides subir a la nube (PDF, imágenes, vídeos, documentos, foto de perfil)</td><td>Guardarlos y, si quieres, compartirlos con un código</td><td>Supabase Storage</td></tr>
+<tr><td>Perfil académico (universidad, facultad, carrera, ciclo y, si lo escribes, código de estudiante)</td><td>Configurar la app</td><td>Cloud Firestore (Google LLC)</td></tr>
+<tr><td>Datos académicos y de estudio (cursos, horario, entregas, evaluaciones, notas, apuntes, tarjetas, preguntas, Agenda y conversaciones con el asistente)</td><td>Sincronizarlos entre tus dispositivos y no perderlos</td><td>Cloud Firestore (Google LLC)</td></tr>
+<tr><td>Archivos que decides subir a la nube (PDF, imágenes, vídeos, documentos, foto de perfil)</td><td>Guardarlos y, si quieres, compartirlos con un código</td><td>Supabase Storage (Supabase, Inc.)</td></tr>
 <tr><td>Contadores diarios de uso de la IA</td><td>Aplicar el límite diario gratuito</td><td>Supabase</td></tr>
 </table>
 
-<h2>3. Asistente con IA</h2>
+<h2>3. Asistente con inteligencia artificial</h2>
 <ul>
-<li><strong>Modo local e «IA en el teléfono» (Gemma):</strong> todo se procesa en tu teléfono. No se envía nada.</li>
+<li><strong>Modo local:</strong> cálculos, búsquedas y resúmenes se hacen en tu teléfono. No se envía nada.</li>
+<li><strong>IA en el teléfono (Gemma, opcional):</strong> si la activas, la app descarga el modelo Gemma 3 1B de Google (unos 555 MB) desde GitHub y responde en tu teléfono, sin enviar tus preguntas a ningún servidor. La descarga no incluye datos tuyos. El modelo está sujeto a los <a href="https://ai.google.dev/gemma/terms">Términos de uso de Gemma</a>.</li>
 <li><strong>IA en la nube (opcional, desactivada por defecto):</strong> si la activas en Ajustes, tu pregunta y el contexto que necesita la respuesta (fragmentos de tus apuntes y documentos relacionados, preguntas de práctica y, si lo permites, tu agenda académica) se envían a <strong>Groq, Inc.</strong> a través de nuestro servidor para generar la respuesta. Si usas el micrófono del asistente, la grabación se envía a Groq para transcribirla y se borra del teléfono después.</li>
 <li>La clave del servicio de IA está solo en nuestro servidor, nunca en la app.</li>
 </ul>
@@ -45,52 +47,77 @@
 <table>
 <tr><th>Permiso</th><th>Para qué</th></tr>
 <tr><td>Cámara</td><td>Escanear documentos y apuntes (se pide al abrir el escáner). El texto se reconoce en el teléfono con Google ML Kit, que envía a Google datos técnicos de diagnóstico (modelo del teléfono, versión de la app, rendimiento y errores, con un identificador por instalación que no te identifica).</td></tr>
-<tr><td>Micrófono</td><td>Notas de voz del asistente con IA en la nube (se pide al tocar el micrófono).</td></tr>
-<tr><td>Notificaciones</td><td>Avisos de clases, entregas, evaluaciones, turnos de trabajo y Agenda.</td></tr>
+<tr><td>Micrófono</td><td>Notas de voz del asistente con la IA en la nube (se pide al tocar el micrófono).</td></tr>
+<tr><td>Notificaciones</td><td>Avisos de clases, entregas, evaluaciones, turnos de trabajo y Agenda. Si lo permites, se leen en voz alta con la voz del teléfono, en el teléfono; por defecto sin nombres de cursos ni de tareas, y nunca en silencio, en vibración ni durante una llamada.</td></tr>
 <tr><td>Alarmas exactas</td><td>Que los avisos lleguen a su hora. Sin él llegan con unos minutos de diferencia.</td></tr>
 <tr><td>Inicio del teléfono</td><td>Volver a programar los avisos tras reiniciar.</td></tr>
-<tr><td>Internet</td><td>Cuenta, sincronización, archivos en la nube, descarga del modelo de IA e IA en la nube.</td></tr>
+<tr><td>Internet</td><td>Cuenta, sincronización, archivos en la nube, descarga del modelo Gemma e IA en la nube.</td></tr>
 </table>
-<p>Los avisos pueden leerse en voz alta con la voz del teléfono. Por defecto no se dicen nombres de cursos ni de tareas, y no se leen con el teléfono en silencio, en vibración o durante una llamada.</p>
 
 <h2>5. Con quién se comparten los datos</h2>
-<p>No vendemos tus datos, no mostramos publicidad y no usamos herramientas de analítica propias. Solo intervienen estos proveedores, que tratan los datos por encargo nuestro para que la app funcione: <strong>Google</strong> (Firebase Authentication y Cloud Firestore), <strong>Supabase</strong> (archivos y contadores) y <strong>Groq</strong> (solo si activas la IA en la nube). Si activas la IA en el teléfono, el modelo Gemma se descarga de GitHub; esa descarga no incluye datos tuyos. Tus archivos solo los ve otra persona si tú le das un código para compartirlos, y puedes retirarle el acceso cuando quieras.</p>
+<p>No vendemos tus datos, no mostramos publicidad y no usamos herramientas de analítica propias. Solo intervienen estos proveedores, que tratan los datos por encargo nuestro para que la app funcione: <strong>Google LLC</strong> (Firebase Authentication, Cloud Firestore, inicio de sesión con Google y ML Kit), <strong>Supabase, Inc.</strong> (archivos y contadores) y <strong>Groq, Inc.</strong> (solo si activas la IA en la nube). Sus servidores pueden estar fuera del Perú (por ejemplo, en Estados Unidos o Brasil); al usar las funciones en la nube consientes esa transferencia. Tus archivos solo los ve otra persona si tú le das un código para compartirlos, y puedes retirarle el acceso cuando quieras.</p>
 
 <h2>6. Seguridad</h2>
 <p>Todas las conexiones usan HTTPS. Cada estudiante solo puede leer sus propios datos: lo garantizan las reglas de seguridad de Firestore y nuestro servidor de archivos, que comprueba tu sesión en cada operación.</p>
 
-<h2>7. Conservación y eliminación</h2>
+<h2>7. Conservación, eliminación y tus derechos</h2>
 <ul>
 <li>Tus datos se conservan mientras tengas la cuenta.</li>
-<li>Puedes eliminar la cuenta y todos sus datos en cualquier momento: ver <a href="eliminar-cuenta.html">Eliminar mi cuenta</a>.</li>
+<li>Puedes eliminar la cuenta y todos sus datos en cualquier momento desde la app (Perfil › Eliminar cuenta) o por correo: ver <a href="eliminar-cuenta.html#es">Eliminar mi cuenta</a>.</li>
+<li>Puedes ejercer tus derechos de acceso, rectificación, cancelación y oposición escribiendo a cerronsotokleideranthony@gmail.com. Responderemos en los plazos de la Ley 29733. Si no estás conforme, puedes acudir a la Autoridad Nacional de Protección de Datos Personales del Perú.</li>
 <li>Las solicitudes que hayas enviado para corregir el catálogo de universidades guardan tu identificador de usuario (no tu nombre ni tu correo) y no se borran desde la app; escríbenos si quieres que se borren.</li>
 <li>Sin cuenta, desinstalar la app borra todos sus datos.</li>
 </ul>
 
 <h2>8. Menores</h2>
-<p>La app está pensada para estudiantes universitarios y no está dirigida a menores de 13 años.</p>
+<p>La edad mínima para usar University OS es 13 años. La app no está dirigida a menores de 13 años y no recopilamos a sabiendas sus datos; si detectamos una cuenta de un menor de 13 años, la eliminaremos.</p>
 
 <h2>9. Cambios</h2>
-<p>Si esta política cambia, actualizaremos la fecha de arriba y, si el cambio es importante, avisaremos en la app.</p>
+<p>Si esta política cambia, actualizaremos la fecha de arriba y, si el cambio es importante, avisaremos en la app. Ver también los <a href="terminos.html#es">Términos y condiciones</a>.</p>
+
 <hr>
-<h1 id="english">University OS privacy policy (English)</h1>
-<p>Last updated: December 1, 2026. Controller: TecnoDev. Contact: <strong>cerronsotokleideranthony@gmail.com</strong>.</p>
-<h2>Without an account</h2>
-<p>You can use the app without an account. Your data then stays only in the app&#39;s private storage on your phone and is not sent to any server. Android automatic backups are turned off for this app.</p>
-<h2>With an account</h2>
-<p>We use your name, email, Google account photo (if you sign in with Google) and user ID to sign you in (Firebase Authentication, Google); your academic profile and your study data (courses, schedule, tasks, grades, notes, flashcards, questions, agenda and assistant chats) are synced in Cloud Firestore (Google); files you choose to upload are stored in Supabase Storage; daily AI usage counters are stored in Supabase.</p>
-<h2>AI assistant</h2>
-<p>Local mode and on-phone AI (Gemma) run entirely on your phone. Cloud AI is optional and off by default: when you turn it on, your question and the context needed for the answer (related excerpts of your notes and documents, practice questions and, if you allow it, your schedule) are sent to Groq, Inc. through our server. Voice notes recorded in the assistant are sent to Groq for transcription and then deleted from the phone.</p>
-<h2>Permissions</h2>
-<p>Camera (document scanner; text is recognized on the phone with Google ML Kit, which sends Google technical diagnostics such as phone model, app version, performance and errors, with a per-install ID that does not identify you), microphone (assistant voice notes with cloud AI), notifications and exact alarms (class, deadline, assessment, work and agenda reminders, optionally read aloud; never in silent or vibrate mode or during calls), boot completed (reschedule reminders) and internet.</p>
-<h2>Sharing</h2>
-<p>We do not sell your data, show ads or use our own analytics tools. Only Google (Firebase), Supabase and Groq (only with cloud AI) process data on our behalf. Your files are visible to someone else only if you give them a share code, which you can revoke.</p>
-<h2>Security</h2>
+<h1 id="en">University OS privacy policy</h1>
+<p>Effective December 1, 2026. Controller: TecnoDev (Peru). Contact: <strong>cerronsotokleideranthony@gmail.com</strong>. Peruvian Law No. 29733 on Personal Data Protection and its regulations apply.</p>
+<h2>1. Without an account</h2>
+<p>You can use the app without an account. Your data then stays only in the app's private storage on your phone and is not sent to any server. Android automatic backups are turned off for this app.</p>
+<h2>2. With an account</h2>
+<p>We use your name, email, Google account photo (if you sign in with Google) and user ID to sign you in (Firebase Authentication, Google LLC). Your academic profile and study data (courses, schedule, tasks, assessments, grades, notes, flashcards, questions, agenda and assistant chats) are synced in Cloud Firestore (Google LLC). Files you choose to upload are stored in Supabase Storage (Supabase, Inc.). Daily AI usage counters are stored in Supabase.</p>
+<h2>3. AI assistant</h2>
+<p>Local mode runs on your phone. On-phone AI (optional) downloads Google's Gemma 3 1B model (about 555 MB) from GitHub and answers on your phone without sending your questions anywhere; the model is subject to the <a href="https://ai.google.dev/gemma/terms">Gemma Terms of Use</a>. Cloud AI is optional and off by default: when on, your question and the context needed for the answer (related excerpts of your notes and documents, practice questions and, if you allow it, your schedule) are sent to Groq, Inc. through our server. Assistant voice notes are sent to Groq for transcription and then deleted from the phone. The AI service key lives only on our server.</p>
+<h2>4. Permissions</h2>
+<p>Camera (document scanner; text is recognized on the phone with Google ML Kit, which sends Google technical diagnostics such as phone model, app version, performance and errors, with a per-install ID that does not identify you), microphone (assistant voice notes with cloud AI), notifications (class, deadline, assessment, work shift and agenda reminders, optionally read aloud on the phone; by default without course or task names, and never in silent or vibrate mode or during calls), exact alarms, boot completed (reschedule reminders) and internet.</p>
+<h2>5. Sharing</h2>
+<p>We do not sell your data, show ads or use our own analytics tools. Only Google LLC (Firebase, Google sign-in, ML Kit), Supabase, Inc. and Groq, Inc. (only with cloud AI) process data on our behalf. Their servers may be outside Peru (for example in the United States or Brazil); by using cloud features you consent to that transfer. Your files are visible to someone else only if you give them a share code, which you can revoke.</p>
+<h2>6. Security</h2>
 <p>All connections use HTTPS. Each student can only read their own data: Firestore security rules and our file server check your session on every request.</p>
-<h2>Retention and deletion</h2>
-<p>Data is kept while you have an account. You can delete your account and all its data at any time: see <a href="eliminar-cuenta.html#english">Delete my account</a>. Catalog correction requests you sent keep your user ID (not your name or email) and are not deleted from the app; email us to delete them.</p>
-<h2>Children</h2>
-<p>The app is meant for university students and is not directed to children under 13.</p>
+<h2>7. Retention, deletion and your rights</h2>
+<p>Data is kept while you have an account. You can delete your account and all its data at any time in the app (Profile › Delete account) or by email: see <a href="eliminar-cuenta.html#en">Delete my account</a>. You can exercise your rights of access, rectification, cancellation and objection by writing to cerronsotokleideranthony@gmail.com; you may also contact Peru's National Authority for Personal Data Protection. Catalog correction requests you sent keep your user ID (not your name or email); email us to delete them.</p>
+<h2>8. Children</h2>
+<p>The minimum age to use University OS is 13. The app is not directed to children under 13 and we do not knowingly collect their data; if we detect an account of a child under 13 we will delete it.</p>
+<h2>9. Changes</h2>
+<p>If this policy changes we will update the date above and, for important changes, notify you in the app. See also the <a href="terminos.html#en">Terms and conditions</a>.</p>
+
+<hr>
+<h1 id="pt">Política de privacidade do University OS</h1>
+<p>Em vigor desde 1 de dezembro de 2026. Responsável: TecnoDev (Peru). Contato: <strong>cerronsotokleideranthony@gmail.com</strong>. Aplica-se a Lei peruana n.º 29733 de Proteção de Dados Pessoais e seu regulamento.</p>
+<h2>1. Sem conta</h2>
+<p>Você pode usar o app sem conta. Nesse caso, seus dados ficam só no armazenamento privado do app no seu celular e não são enviados a nenhum servidor. Os backups automáticos do Android estão desativados para este app.</p>
+<h2>2. Com uma conta</h2>
+<p>Usamos seu nome, e-mail, foto da conta Google (se você entrar com o Google) e identificador de usuário para o login (Firebase Authentication, Google LLC). Seu perfil acadêmico e seus dados de estudo (disciplinas, horários, entregas, avaliações, notas, anotações, flashcards, perguntas, agenda e conversas com o assistente) são sincronizados no Cloud Firestore (Google LLC). Os arquivos que você decidir enviar ficam no Supabase Storage (Supabase, Inc.). Os contadores diários de uso da IA ficam no Supabase.</p>
+<h2>3. Assistente com IA</h2>
+<p>O modo local funciona no seu celular. A IA no celular (opcional) baixa o modelo Gemma 3 1B do Google (cerca de 555 MB) pelo GitHub e responde no próprio celular, sem enviar suas perguntas; o modelo está sujeito aos <a href="https://ai.google.dev/gemma/terms">Termos de uso do Gemma</a>. A IA na nuvem é opcional e vem desativada: se você ativar, sua pergunta e o contexto necessário (trechos relacionados das suas anotações e documentos, perguntas de prática e, se você permitir, sua agenda) são enviados ao Groq, Inc. pelo nosso servidor. As notas de voz do assistente são enviadas ao Groq para transcrição e depois apagadas do celular. A chave do serviço de IA fica só no nosso servidor.</p>
+<h2>4. Permissões</h2>
+<p>Câmera (scanner de documentos; o texto é reconhecido no celular com o Google ML Kit, que envia ao Google dados técnicos de diagnóstico como modelo do celular, versão do app, desempenho e erros, com um identificador por instalação que não identifica você), microfone (notas de voz do assistente com IA na nuvem), notificações (avisos de aulas, entregas, avaliações, turnos de trabalho e agenda, que podem ser lidos em voz alta no celular; por padrão sem nomes de disciplinas ou tarefas, e nunca no modo silencioso, vibração ou durante chamadas), alarmes exatos, inicialização do celular (reprogramar avisos) e internet.</p>
+<h2>5. Compartilhamento</h2>
+<p>Não vendemos seus dados, não exibimos anúncios e não usamos ferramentas de análise próprias. Apenas Google LLC (Firebase, login com Google, ML Kit), Supabase, Inc. e Groq, Inc. (só com a IA na nuvem) tratam dados em nosso nome. Os servidores podem ficar fora do Peru (por exemplo, nos Estados Unidos ou no Brasil); ao usar as funções na nuvem você consente com essa transferência. Seus arquivos só são vistos por outra pessoa se você der um código de compartilhamento, que pode ser revogado.</p>
+<h2>6. Segurança</h2>
+<p>Todas as conexões usam HTTPS. Cada estudante só pode ler os próprios dados: as regras de segurança do Firestore e nosso servidor de arquivos verificam sua sessão em cada operação.</p>
+<h2>7. Retenção, exclusão e seus direitos</h2>
+<p>Os dados são mantidos enquanto você tiver uma conta. Você pode excluir a conta e todos os dados a qualquer momento no app (Perfil › Excluir conta) ou por e-mail: veja <a href="eliminar-cuenta.html#pt">Excluir minha conta</a>. Você pode exercer seus direitos de acesso, retificação, cancelamento e oposição escrevendo para cerronsotokleideranthony@gmail.com; também pode recorrer à Autoridade Nacional de Proteção de Dados Pessoais do Peru. As solicitações de correção do catálogo guardam seu identificador de usuário (não seu nome nem seu e-mail); escreva-nos para apagá-las.</p>
+<h2>8. Menores</h2>
+<p>A idade mínima para usar o University OS é 13 anos. O app não é direcionado a menores de 13 anos e não coletamos dados deles intencionalmente; se detectarmos a conta de um menor de 13 anos, ela será excluída.</p>
+<h2>9. Alterações</h2>
+<p>Se esta política mudar, atualizaremos a data acima e, em mudanças importantes, avisaremos no app. Veja também os <a href="terminos.html#pt">Termos e condições</a>.</p>
 
 </body>
 </html>
