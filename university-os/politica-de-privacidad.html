@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>University OS — Política de privacidad</title>
+<style>
+  body { font-family: system-ui, sans-serif; line-height: 1.55; max-width: 44rem; margin: 0 auto; padding: 1rem 1rem 3rem; color: #1b1530; background: #fff; }
+  h1 { font-size: 1.5rem; } h2 { font-size: 1.15rem; margin-top: 2rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { border: 1px solid #d9d3ea; padding: .45rem .55rem; text-align: left; vertical-align: top; }
+  th { background: #f3f0fb; }
+  .nota { border-left: 4px solid #6d4bd8; background: #f5f2fd; padding: .6rem .9rem; }
+  nav { font-size: .9rem; margin-bottom: 1rem; }
+  @media (prefers-color-scheme: dark) { body { background: #100d18; color: #e8e4f3; } th { background: #1e1830; } th, td { border-color: #352d4d; } .nota { background: #1b1530; border-color: #a58cff; } a { color: #b9a6ff; } }
+</style>
+</head>
+<body>
+<nav><a href="index.html">University OS</a> · <a href="politica-de-privacidad.html">Privacidad / Privacy</a> · <a href="eliminar-cuenta.html">Eliminar cuenta / Delete account</a></nav>
+<h1>Política de privacidad de University OS</h1>
+<p>Última actualización: 1 de diciembre de 2026. <a href="#english">English below</a>.</p>
+<p>University OS es una app para organizar la vida universitaria: cursos, horario, entregas, evaluaciones, apuntes, estudio y un asistente. Responsable: TecnoDev. Contacto: <strong>cerronsotokleideranthony@gmail.com</strong>.</p>
+
+<h2>1. Sin cuenta, todo queda en tu teléfono</h2>
+<p>Puedes usar la app sin crear una cuenta. En ese modo tus datos se guardan solo en el almacenamiento privado de la app y no se envían a ningún servidor. Las copias de seguridad automáticas de Android están desactivadas para esta app.</p>
+
+<h2>2. Datos que se usan con una cuenta</h2>
+<table>
+<tr><th>Dato</th><th>Para qué</th><th>Dónde se guarda</th></tr>
+<tr><td>Nombre, correo y, si entras con Google, la foto de la cuenta</td><td>Iniciar sesión y mostrar tu perfil</td><td>Firebase Authentication (Google)</td></tr>
+<tr><td>Identificador de usuario</td><td>Separar tus datos de los de otras personas</td><td>Firebase y Supabase</td></tr>
+<tr><td>Perfil académico (universidad, facultad, carrera, ciclo y, si lo escribes, código de estudiante)</td><td>Configurar la app</td><td>Cloud Firestore (Google)</td></tr>
+<tr><td>Datos académicos y de estudio (cursos, horario, entregas, notas, apuntes, tarjetas, preguntas, Agenda y conversaciones con el asistente)</td><td>Sincronizarlos entre tus dispositivos y no perderlos</td><td>Cloud Firestore (Google)</td></tr>
+<tr><td>Archivos que decides subir a la nube (PDF, imágenes, vídeos, documentos, foto de perfil)</td><td>Guardarlos y, si quieres, compartirlos con un código</td><td>Supabase Storage</td></tr>
+<tr><td>Contadores diarios de uso de la IA</td><td>Aplicar el límite diario gratuito</td><td>Supabase</td></tr>
+</table>
+
+<h2>3. Asistente con IA</h2>
+<ul>
+<li><strong>Modo local e «IA en el teléfono» (Gemma):</strong> todo se procesa en tu teléfono. No se envía nada.</li>
+<li><strong>IA en la nube (opcional, desactivada por defecto):</strong> si la activas en Ajustes, tu pregunta y el contexto que necesita la respuesta (fragmentos de tus apuntes y documentos relacionados, preguntas de práctica y, si lo permites, tu agenda académica) se envían a <strong>Groq, Inc.</strong> a través de nuestro servidor para generar la respuesta. Si usas el micrófono del asistente, la grabación se envía a Groq para transcribirla y se borra del teléfono después.</li>
+<li>La clave del servicio de IA está solo en nuestro servidor, nunca en la app.</li>
+</ul>
+
+<h2>4. Permisos del teléfono</h2>
+<table>
+<tr><th>Permiso</th><th>Para qué</th></tr>
+<tr><td>Cámara</td><td>Escanear documentos y apuntes (se pide al abrir el escáner). El texto se reconoce en el teléfono con Google ML Kit.</td></tr>
+<tr><td>Micrófono</td><td>Notas de voz del asistente con IA en la nube (se pide al tocar el micrófono).</td></tr>
+<tr><td>Notificaciones</td><td>Avisos de clases, entregas, evaluaciones, turnos de trabajo y Agenda.</td></tr>
+<tr><td>Alarmas exactas</td><td>Que los avisos lleguen a su hora. Sin él llegan con unos minutos de diferencia.</td></tr>
+<tr><td>Inicio del teléfono</td><td>Volver a programar los avisos tras reiniciar.</td></tr>
+<tr><td>Internet</td><td>Cuenta, sincronización, archivos en la nube, descarga del modelo de IA e IA en la nube.</td></tr>
+</table>
+<p>Los avisos pueden leerse en voz alta con la voz del teléfono. Por defecto no se dicen nombres de cursos ni de tareas, y no se leen con el teléfono en silencio, en vibración o durante una llamada.</p>
+
+<h2>5. Con quién se comparten los datos</h2>
+<p>No vendemos tus datos, no mostramos publicidad y no usamos herramientas de analítica. Solo intervienen estos proveedores, que tratan los datos por encargo nuestro para que la app funcione: <strong>Google</strong> (Firebase Authentication y Cloud Firestore), <strong>Supabase</strong> (archivos y contadores) y <strong>Groq</strong> (solo si activas la IA en la nube). Si activas la IA en el teléfono, el modelo Gemma se descarga de GitHub; esa descarga no incluye datos tuyos. Tus archivos solo los ve otra persona si tú le das un código para compartirlos, y puedes retirarle el acceso cuando quieras.</p>
+
+<h2>6. Seguridad</h2>
+<p>Todas las conexiones usan HTTPS. Cada estudiante solo puede leer sus propios datos: lo garantizan las reglas de seguridad de Firestore y nuestro servidor de archivos, que comprueba tu sesión en cada operación.</p>
+
+<h2>7. Conservación y eliminación</h2>
+<ul>
+<li>Tus datos se conservan mientras tengas la cuenta.</li>
+<li>Puedes eliminar la cuenta y todos sus datos en cualquier momento: ver <a href="eliminar-cuenta.html">Eliminar mi cuenta</a>.</li>
+<li>Las solicitudes que hayas enviado para corregir el catálogo de universidades guardan tu identificador de usuario (no tu nombre ni tu correo) y no se borran desde la app; escríbenos si quieres que se borren.</li>
+<li>Sin cuenta, desinstalar la app borra todos sus datos.</li>
+</ul>
+
+<h2>8. Menores</h2>
+<p>La app está pensada para estudiantes universitarios y no está dirigida a menores de 13 años.</p>
+
+<h2>9. Cambios</h2>
+<p>Si esta política cambia, actualizaremos la fecha de arriba y, si el cambio es importante, avisaremos en la app.</p>
+<hr>
+<h1 id="english">University OS privacy policy (English)</h1>
+<p>Last updated: December 1, 2026. Controller: TecnoDev. Contact: <strong>cerronsotokleideranthony@gmail.com</strong>.</p>
+<h2>Without an account</h2>
+<p>You can use the app without an account. Your data then stays only in the app&#39;s private storage on your phone and is not sent to any server. Android automatic backups are turned off for this app.</p>
+<h2>With an account</h2>
+<p>We use your name, email, Google account photo (if you sign in with Google) and user ID to sign you in (Firebase Authentication, Google); your academic profile and your study data (courses, schedule, tasks, grades, notes, flashcards, questions, agenda and assistant chats) are synced in Cloud Firestore (Google); files you choose to upload are stored in Supabase Storage; daily AI usage counters are stored in Supabase.</p>
+<h2>AI assistant</h2>
+<p>Local mode and on-phone AI (Gemma) run entirely on your phone. Cloud AI is optional and off by default: when you turn it on, your question and the context needed for the answer (related excerpts of your notes and documents, practice questions and, if you allow it, your schedule) are sent to Groq, Inc. through our server. Voice notes recorded in the assistant are sent to Groq for transcription and then deleted from the phone.</p>
+<h2>Permissions</h2>
+<p>Camera (document scanner; text is recognized on the phone with Google ML Kit), microphone (assistant voice notes with cloud AI), notifications and exact alarms (class, deadline, assessment, work and agenda reminders, optionally read aloud; never in silent or vibrate mode or during calls), boot completed (reschedule reminders) and internet.</p>
+<h2>Sharing</h2>
+<p>We do not sell your data, show ads or use analytics. Only Google (Firebase), Supabase and Groq (only with cloud AI) process data on our behalf. Your files are visible to someone else only if you give them a share code, which you can revoke.</p>
+<h2>Security</h2>
+<p>All connections use HTTPS. Each student can only read their own data: Firestore security rules and our file server check your session on every request.</p>
+<h2>Retention and deletion</h2>
+<p>Data is kept while you have an account. You can delete your account and all its data at any time: see <a href="eliminar-cuenta.html#english">Delete my account</a>. Catalog correction requests you sent keep your user ID (not your name or email) and are not deleted from the app; email us to delete them.</p>
+<h2>Children</h2>
+<p>The app is meant for university students and is not directed to children under 13.</p>
+
+</body>
+</html>
